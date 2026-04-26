@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORNIS - Ejercicios Flexbox</title>
+  <link rel="stylesheet" href="stilo.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO CON LOGO -->
+  <div class="page-header">
+    <img class="logo-img" src="ornis-logo.png" alt="Logo Ornis">
+    <div class="header-wrap">
+      <h1>ORNIS</h1>
+      <p>Avistamiento de aves · Cusco, Perú</p>
+    </div>
+  </div>
+
+  <!-- EJERCICIO 1: BARRA DE NAVEGACIÓN -->
+  <div class="seccion">
+    <p class="seccion-titulo">Ejercicio 1 — Barra de navegación con Flexbox</p>
+    <nav>
+      <div class="nav-logo">
+        <img src="ornis-logo.png" alt="Logo Ornis">
+        <span class="nav-logo-texto">ORNIS</span>
+      </div>
+      <ul class="nav-menu">
+        <li class="activo"><a href="#">Inicio</a></li>
+        <li><a href="#">Avistamientos</a></li>
+        <li><a href="#">Galería</a></li>
+        <li><a href="#">Mapa</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- EJERCICIO 2: GALERÍA DE TARJETAS -->
+  <div class="seccion">
+    <p class="seccion-titulo">Ejercicio 2 — Galería de tarjetas con flex-wrap</p>
+    <div class="galeria">
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono">🦜</div>
+        <h3>Motmot andino</h3>
+        <p>Cola en raqueta. Avistado en laderas de Cusco.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-2">🦅</div>
+        <h3>Cóndor andino</h3>
+        <p>El ave más grande de América del Sur.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-3">🐦‍⬛</div>
+        <h3>Pato</h3>
+        <p>Plumaje iridiscente verde y rojo. Símbolo andino.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-4">🐦</div>
+        <h3>Colibrí gigante</h3>
+        <p>El colibrí más grande del mundo. Habita la puna.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-5">🦆</div>
+        <h3>Pato de torrente</h3>
+        <p>Especialista en ríos rápidos. Nada contra la corriente.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-6">🐦</div>
+        <h3>Carpintero andino</h3>
+        <p>Plumaje rojo y negro. Bosques de altura en Cusco.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-7">🦚</div>
+        <h3>Loro de frente roja</h3>
+        <p>Perico andino brillante. Vive en valles interandinos.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+      <div class="tarjeta">
+        <div class="tarjeta-icono icono-8">🦅</div>
+        <h3>Águila solitaria</h3>
+        <p>Rapaz poco conocida. Observada en zonas boscosas.</p>
+        <button class="tarjeta-btn">Ver registro</button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- EJERCICIO 3: HERO -->
+  <div class="seccion">
+    <p class="seccion-titulo">Ejercicio 3 — Sección principal (hero) — flex-direction: row</p>
+
+    <div class="hero">
+      <div class="hero-texto">
+        <h2>Registra y descubre aves en Cusco</h2>
+        <p>Ornis es la plataforma de avistamiento de aves del Cusco. Registra tus observaciones, explora el mapa y contribuye a la ciencia ciudadana en los Andes.</p>
+        <button class="hero-btn">Registrar avistamiento</button>
+      </div>
+      <div class="hero-imagen">
+        <img src="ornis-logo.png" alt="Ornis">
+      </div>
+    </div>
+
+    <!-- ACTIVIDAD: flex-direction column -->
+    <div class="hero-vertical">
+      <p class="actividad-label">Actividad — flex-direction: column</p>
+      <div class="bloque-texto">
+        <h2>Registra y descubre aves en Cusco</h2>
+        <p>Ornis es la plataforma de avistamiento de aves del Cusco. Registra tus observaciones y contribuye a la ciencia ciudadana.</p>
+        <button class="hero-btn">Registrar avistamiento</button>
+      </div>
+      <div class="bloque-imagen">
+        <img src="ornis-logo.png" alt="Ornis" class="logo-blanco">
+      </div>
+      <p class="nota-column">
+        <strong>¿Cuándo usar flex-direction: column?</strong><br>
+        Es útil en diseño móvil, formularios de registro, secciones de perfil y cualquier layout donde el contenido fluya de arriba hacia abajo en lugar de izquierda a derecha.
+      </p>
+    </div>
+
+  </div>
+
+</body>
+</html>
